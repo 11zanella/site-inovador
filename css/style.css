@@ -1,0 +1,23 @@
+body{
+    background-color: blueviolet;
+    color: antiquewhite;
+    font-size: 1.2rem;
+    text-align: center;
+}
+
+header{
+    background-color: black;
+    border-radius: 10px;
+}
+
+.ipod img{
+    border-radius: 16px;
+    height: 360px;
+    width: 360px;
+}
+
+.empatia img{
+    border-radius: 16px;
+    height: 360px;
+    width: 360px;
+}
